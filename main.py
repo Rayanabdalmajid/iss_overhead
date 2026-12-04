@@ -3,8 +3,8 @@ from datetime import datetime
 import smtplib
 import os
 
-MY_LAT = 31.200092
-MY_LONG = 29.918739
+MY_LAT = 30.044420
+MY_LONG = 31.235712
 
 MY_EMAIL os.environ.get("MY_EMAIL")
 MY_PASSWORD = os.environ.get("MY_PASSWORD")
