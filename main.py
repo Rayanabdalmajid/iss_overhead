@@ -1,12 +1,13 @@
 import requests
 from datetime import datetime
 import smtplib
+import os
 
 MY_LAT = 31.200092
 MY_LONG = 29.918739
 
-MY_EMAIL = ""
-MY_PASSWORD = ""
+MY_EMAIL os.environ.get("MY_EMAIL")
+MY_PASSWORD = os.environ.get("MY_PASSWORD")
 
 def is_iss_close():
     response = requests.get(url="http://api.open-notify.org/iss-now.json")
